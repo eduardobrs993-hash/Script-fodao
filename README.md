@@ -1,0 +1,2 @@
+# Script-fodao
+Aimbot
